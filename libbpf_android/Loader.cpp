@@ -518,7 +518,12 @@ static bool IsAllowed(bpf_prog_type type, const bpf_prog_type* allowed, size_t n
             return true;
     }
 
+#if 0
     return false;
+#else
+	// XC-TODO: [workaround] force allow
+	return true;
+#endif
 }
 
 /* Read a section by its index - for ex to get sec hdr strtab blob */
